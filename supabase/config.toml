@@ -1,0 +1,3 @@
+# Replace this value with your own Supabase project reference.
+# Find it in your Supabase dashboard under Project Settings → General.
+project_id = "your-project-ref"
